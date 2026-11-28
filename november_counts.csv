@@ -1,0 +1,5 @@
+muscle,expected,v10_prediction,scans
+Breast,CS,CS,25
+Breast,Non-CS,Non-CS,20
+Leg,CS,CS,25
+Leg,Non-CS,Non-CS,20
